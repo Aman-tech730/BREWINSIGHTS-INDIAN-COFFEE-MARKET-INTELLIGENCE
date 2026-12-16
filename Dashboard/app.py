@@ -9,8 +9,8 @@ import plotly.graph_objects as go
 import streamlit as st
 
 BASE = Path(__file__).resolve().parent.parent
-DATA = BASE / "data"
-OUT = BASE / "outputs" / "datasets"
+DATA = BASE / "Data" / "Modules"
+OUT = BASE / "Outputs" / "Datasets"
 
 PRIMARY = "#2E3A2F"
 SECONDARY = "#6B7F5B"
