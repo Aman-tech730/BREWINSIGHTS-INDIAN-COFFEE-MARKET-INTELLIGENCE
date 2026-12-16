@@ -22,6 +22,8 @@ BrewInsights is an end-to-end analytics project built to understand **coffee con
 
 **Raw Survey → Cleaning → EDA → Segmentation → Predictive Modeling → Demand Analysis → City Intelligence → Dashboard**
 
+## ☕📊 [Live Dashboard: Try BrewInsights 🚀](https://brewinsights-indian-coffee-market-intelligence-y4szsagljdxabkd.streamlit.app/)
+
 ---
 
 ## 📂 Repository Structure
