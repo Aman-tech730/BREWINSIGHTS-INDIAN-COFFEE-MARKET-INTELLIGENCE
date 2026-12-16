@@ -39,4 +39,4 @@ If Python is available normally, this also works:
 python -m streamlit run dashboard\app.py
 ```
 
-Then open the Local URL shown by Streamlit, normally http://localhost:8501.
+Then open the Local URL shown by Streamlit, normally https://brewinsights-indian-coffee-market-intelligence-y4szsagljdxabkd.streamlit.app/.
